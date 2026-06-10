@@ -1,0 +1,19 @@
+- [x] Analyze current behavior (Pharmacy + Daily Ledger)
+- [x] Present proposal per strategy1.md
+- [x] Get user approval
+- [x] Step 1: Add non-inventory Fees to Pharmacy invoice
+  - [x] Add `_fees` state variable to PharmacyPage
+  - [x] Add `_showAddFeeDialog()` method (Fee Name + Amount dialog)
+  - [x] Add "Add Fee" button in invoice panel
+  - [x] Display fees in cart with purple icon and "Fee:" prefix
+  - [x] Include fees in `_grandTotal`
+  - [x] Modify `_completeSale()` to include fees in invoice data
+  - [x] Fees have NO stock deduction, NO COGS impact
+  - [x] Modify `_showInvoicePopup()` to show saved fees from Firestore
+  - [x] Allow completing sale with fees only (no medication items)
+- [x] Fix: Fees excluded from shareholder distribution
+  - [x] Added `_pharmacyFees` field to DailyLedgerPage
+  - [x] `_loadPharmacyData()` now sums fees separately from invoices
+  - [x] `pharmacyProfit` = (Sales - Fees) - COGS (not Sales - COGS)
+  - [x] Local ledger date-range view correctly excludes fees from profit
+- [ ] Step 2: Auto-calculation of Trust Welfare in Daily Ledger (pending)

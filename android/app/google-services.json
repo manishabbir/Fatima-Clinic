@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "735635987748",
+    "project_id": "mani-d4e9f",
+    "storage_bucket": "mani-d4e9f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735635987748:android:e12a8ab06a6e6f7a05a7b1",
+        "android_client_info": {
+          "package_name": "com.example.clinicfatima"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9BU4EeXtezx0SxIt2yF9YMKkpXD5e_VA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735635987748:android:a3dd1413f2f9073f05a7b1",
+        "android_client_info": {
+          "package_name": "com.example.mani"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9BU4EeXtezx0SxIt2yF9YMKkpXD5e_VA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
